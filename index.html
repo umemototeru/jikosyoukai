@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Your Name</title>
+  <meta name="description" content="自己紹介、制作実績、スキル、連絡先をまとめたポートフォリオサイトです。">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Portfolio home"></a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#about">自己紹介</a>
+      <a href="#works">制作物</a>
+      <a href="#contact">連絡先</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <h2 id="hero-title">うめもと てる</h2>
+        <h1 id="hero-title">梅本 輝</h1>
+        <p class="lead">
+            企画から実装まで、使う人の気持ちに寄り添った体験づくりを大切にしています。
+            ここには自己紹介、制作実績、スキルをまとめています。
+          </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#works">実績を見る</a>
+          <a class="button secondary" href="#contact">連絡する</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section split-section" aria-labelledby="about-title">
+      <div>
+        <p class="section-label"></p>
+        <h2 id="about-title">自己紹介</h2>
+      </div>
+      <div class="section-body">
+        <p>
+            はじめまして。梅本と申します。
+            私は高校を卒業後に山口県で建設現場の現場監督を7年半勤め、2024年10月にIT業界へ転職しました。
+            現在は、SESとして要件定義をメインに従事しています。
+            Webサイトやアプリケーションの作成は業務とは別で学び、作成しております。
+            見た目の美しさだけでなく、読みやすさ、操作しやすさ、長く使える設計を目指して取り組みます。
+          </p>
+
+      </div>
+    </section>
+    <div>
+      <section id="works" class="section" aria-labelledby="works-title">
+        <div class="section-heading" style="display: flex; flex-direction: column; align-items: flex-start; text-align: left;">
+          <p class="section-label" style="margin: 0 0 4px 0;"></p>
+          <h2 id="works-title">制作物</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <span class="work-number">01</span>
+            <h3>自己紹介サイト</h3>
+            <p>プロフィール、スキル、連絡先を1ページに整理したレスポンシブサイト。</p>
+            <a href="#" aria-label="自己紹介サイトの詳細">View project</a>
+          </article>
+          <article class="work-card">
+            <span class="work-number">02</span>
+            <h3>SNSアプリ</h3>
+            <p>一般的な機能を有したSNSアプリ。</p>
+            <a href="http://localhost/" target="_blank" rel="noopener noreferrer" aria-label="SNSアプリの詳細（新しいタブで開きます）">http://localhost/</a>
+          </article>
+        </div>
+
+
+        <section id="contact" class="contact-section" aria-labelledby="contact-title">
+          <p class="section-label"></p>
+          <h2 id="contact-title">連絡先</h2>
+          <p>
+          制作の相談、仕事のご依頼など、お気軽にご連絡ください。
+        </p>
+          <a class="button primary" href="mailto:your.email@example.com">t.umemoto4@outlook.jp</a>
+        </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; 2026 Your Name. All rights reserved.</small>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
